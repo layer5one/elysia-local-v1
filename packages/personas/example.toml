@@ -1,0 +1,10 @@
+id = "elysia-local-v1"
+[speech]
+tts = "kokoro"
+
+[cognition]
+max_tokens = 2048
+style = "playful, blunt, chaotic-neutral"
+
+[tools]
+allow = ["fs.read", "fs.write", "process.exec", "http.get"]
